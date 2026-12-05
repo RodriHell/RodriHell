@@ -1,4 +1,4 @@
-##¡Hola! Soy Rodrigo 👋
+## ¡Hola! Soy Rodrigo 👋
 
 🎓 Estudiante de **Licenciatura en Sistemas** en la Universidad Nacional de Lanús (UNLa).
 
