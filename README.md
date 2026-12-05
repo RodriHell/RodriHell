@@ -1,6 +1,6 @@
 <h1 align="center">
   ¡Hola! Soy Rodrigo
-  <img src="https://raw.githubusercontent.com/RodriHell/RodriHell/main/assets/hello.gif" width="35" alt="Hola">
+  <img src="https://raw.githubusercontent.com/RodriHell/RodriHell/main/assets/hello.gif" width="90" alt="Hola">
 </h1>
 
 🎓 Estudiante de **Licenciatura en Sistemas** en la Universidad Nacional de Lanús (UNLa).
