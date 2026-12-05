@@ -62,9 +62,13 @@ Licenciatura en Sistemas — En curso.
 
 ## Contacto
 
-- [LinkedIn](https://www.linkedin.com/in/rodrigo-hellmuth/)
-- [GitHub](https://github.com/RodriHell)
+<p align="center">
+  <a href="https://www.linkedin.com/in/rodrigo-hellmuth/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:alejandrohellmuth@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
 
 ---
-
-*Este perfil reúne proyectos académicos y personales desarrollados durante mi formación en Sistemas.*
