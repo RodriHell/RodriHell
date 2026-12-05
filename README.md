@@ -1,16 +1,67 @@
-## Hi there 👋
+##¡Hola! Soy Rodrigo 👋
 
-<!--
-**RodriHell/RodriHell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de **Licenciatura en Sistemas** en la Universidad Nacional de Lanús (UNLa).
 
-Here are some ideas to get you started:
+Me interesa la tecnología, el desarrollo de software y la resolución de problemas mediante herramientas digitales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+En este perfil comparto proyectos académicos y personales realizados durante mi formación, donde aplico conocimientos de programación, bases de datos y arquitectura de computadoras.
+
+---
+
+## 🛠️ Conocimientos técnicos
+
+### 💻 Programación
+- **C:** conocimientos básicos de programación, estructuras de datos y manejo de memoria dinámica.
+- **Assembly:** conocimientos básicos de programación para microcontroladores PIC16F628A.
+
+### 🗄️ Bases de datos
+- **SQL / MySQL:** conocimientos académicos de bases de datos relacionales y consultas SQL.
+
+### 🔧 Herramientas
+- **Microsoft Excel:** manejo práctico de fórmulas, funciones, filtros y organización de datos.
+- **Git / GitHub:** conocimientos básicos de control de versiones y gestión de repositorios.
+
+---
+
+## 📂 Proyectos destacados
+
+### Terminal Automotriz — MySQL
+Proyecto académico de bases de datos relacionales orientado a la gestión de información, stock e insumos de una terminal automotriz.
+
+### Listas Enlazadas — C
+Implementación de estructuras de datos dinámicas mediante listas enlazadas, utilizando punteros y operaciones de inserción, eliminación y ordenamiento.
+
+### Proyecto Canal de TV — C
+Desarrollo de una aplicación de consola para gestionar información relacionada con canales, programas y personajes.
+
+### Proyectos PIC — Assembly
+Desarrollo de programas para el microcontrolador PIC16F628A. Implementación de secuencias de LEDs, contadores ascendentes y descendentes y visualización mediante displays de siete segmentos.
+
+---
+
+## Formación académica
+
+**Universidad Nacional de Lanús (UNLa)**  
+Licenciatura en Sistemas — En curso.
+
+**Bachiller en Economía y Administración**
+
+---
+
+## Intereses
+
+- Desarrollo de software.
+- Sistemas de información y bases de datos.
+- Automatización y soluciones digitales.
+- Aprendizaje y desarrollo de nuevas herramientas tecnológicas.
+
+---
+
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/rodrigo-hellmuth/)
+- [GitHub](https://github.com/RodriHell)
+
+---
+
+*Este perfil reúne proyectos académicos y personales desarrollados durante mi formación en Sistemas.*
